@@ -7,4 +7,4 @@ load_dotenv()
 if os.getenv("OPENAI_API_KEY"):
     print("OpenAi key loaded.")
 else:
-    print("Groq key is missing.")
+    print("OpenAi key is missing.")
